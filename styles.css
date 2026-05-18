@@ -1,0 +1,32 @@
+/*.headerContainer {
+    display : flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 100px;
+    width: 100%;
+}*/
+
+html {
+    background-color: #131313;
+}
+
+.logContainer {
+    width: 100vw;
+
+}
+
+.navLinks {
+    display : flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1px;
+    width: 90vw;
+    margin-left: 4vw;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-style: bold;
+    font-size: large;
+}
+
+.clr {
+    color : yellow;
+}
